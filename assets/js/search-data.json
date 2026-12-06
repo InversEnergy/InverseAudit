@@ -29,7 +29,7 @@
   },"4": {
     "doc": "The ASHRAE Level 1 and Level 2 reports",
     "title": "The ASHRAE Level 1 and Level 2 reports",
-    "content": "Choose the ASHRAE Level 1 or Level 2 report when a program asks for an ASHRAE Standard 211 energy audit. It adds the pages the standard asks for at that level, and a qualified energy auditor completes them after a site visit. For: Analyzer (others: view-only)Where: Energy Auditing, Report in the building bar and the Site visit tab . | Which report to use | Choose the report . | What Level 1 leaves out | . | If the project doesn’t need to meet Standard 211 | The Site visit tab . | Who visits and who analyzes | Narratives | Measure text and priorities | . | What the report adds . | Equipment as the model’s totals | Figures the standard’s forms ask for | When a utility’s bills don’t match the model | . | Checks against the site visit and the bills | Draft until it’s complete | Download the PDFs | What the auditor still decides | Related | . ",
+    "content": "Choose the ASHRAE Level 1 or Level 2 report when a program asks for an ASHRAE Standard 211 energy audit. It adds the pages the standard asks for at that level, and a qualified energy auditor completes them after a site visit. For: Analyzer (others: view-only)Where: Energy Auditing, Report in the building bar and the Site visit tab . | Which report to use | Choose the report . | What Level 1 leaves out | . | If the project doesn’t need to meet Standard 211 | The Site visit tab . | Who visits and who analyzes | Narratives | Measure text and priorities | . | What the report adds . | Equipment as the model’s totals | Figures the standard’s forms ask for | On-site generation and export | When a utility’s bills don’t match the model | . | Checks against the site visit and the bills | Draft until it’s complete | Download the PDFs | What the auditor still decides | Related | . ",
     "url": "/audit/ashrae-level-2/",
     
     "relUrl": "/audit/ashrae-level-2/"
@@ -57,14 +57,14 @@
   },"8": {
     "doc": "The ASHRAE Level 1 and Level 2 reports",
     "title": "The Site visit tab",
-    "content": "The qualified energy auditor fills in the Site visit tab after visiting the building. Its sections are listed on the left, each with how many of its entries are done: . | Site visit and interviews - The dates, who was on site and whether the qualified energy auditor was one of them, the areas and systems visited, what was checked, the interviews, operation and maintenance observations, and the main findings for the Executive summary. | Items to verify - What the owner or operator provided and what the calibration found, in the usual audit order, under three headings: Envelope (the roof, exterior walls, exposed floor over open parking only, fenestration and air leakage), HVAC (the operating hours, setpoints, heating, cooling, fans and supply air, outside air, and pumps when the model has them) and Water heating, lighting, loads (water heating, lighting, and plug and process loads). Type what they gave you (drawings, BAS printouts, interviews) in Provided. With monthly bills it starts from the Systems dialog, and reset to the Systems dialog puts that value back. Provided is for the report only: it doesn’t change the model. Tick Confirmed when the site visit agrees with the model, or write what was found under Found: on site, in drawings or in interviews. A ticked item’s figures print as Modeled, verified. An unticked item’s figures print as Modeled, verify while the report is a draft, and as Modeled once it isn’t. In the PDF, an item with nothing provided, not confirmed, nothing found and no Differs note is left out; its figures still print in their own section, marked Modeled, verify (or Modeled). Once the report is no longer a draft, the PDF heads the table Calibrated model compared with the building instead of Items to verify on site, since what was found can come from drawings and interviews as well as the site visit. Recalibrating clears the ticks, since the calibrated values can change; what you wrote is kept. | Facility and contacts - Renovations, earlier audits, landmark status, the owner and bill payer, other space types, the occupancy schedule, and the walls on each side of the building. | Envelope, HVAC and Water heating, lighting, loads - What the model can’t know, such as construction, condition, controls and nameplates. | Equipment inventory - The units installed, one row for each unit or group of identical units. | Utility accounts and rates - Account and meter numbers, and the tariffs; and, when a utility’s bills don’t match the model, the Calibration follow-up (see When a utility’s bills don’t match the model). | Measures and package - The review with the owner, planned dates, reasons for measures not evaluated, funding, O&amp;M and M&amp;V costs, and the assessment of solar PV and combined heat and power. | Compliance page - Whether the project must meet ASHRAE Standard 211, the building owner, the auditor and their qualification, and the dates the Level 1 and Level 2 audits were completed. A date left empty prints as the Assessment Date, the day the audit is posted. | . Each entry saves when you leave it. For tables, click Add a row to add a row and × to remove one. The entries lock while the audit is posted, and only the building’s analyzer can change them. The number on the tab is how many entries are still empty. An entry left empty isn’t printed, and neither is its title. A table or column with nothing else in it is left out too. The exception is the compliance form (Form A): it keeps all its lines, blank where nothing is entered, so it can be filled in by hand. Who visits and who analyzes . Standard 211 has the qualified energy auditor walk the building (ASHRAE Interpretation IC 211-2018-1). Others can visit too, and someone else can analyze the data. Under Site visit and interviews, list everyone in Who was on site, with their roles, and answer Qualified energy auditor on site. No keeps the report a draft, and the compliance form says the auditor wasn’t on site. The auditor named on the Compliance page signs the cover. When the building’s analyzer is someone else, the cover adds Energy analysis under Prepared by, with the analyzer’s name and credential from their profile, and the audit overview and the Facility description’s contacts list them as the energy analyst. The analyzer counts as the auditor when their name is in the Compliance page’s auditor entry. Narratives . Envelope, HVAC and Water heating, lighting, loads each have narratives for describing the building as found, for example “Systems installed” for the HVAC. They’re optional, so a narrative left empty doesn’t keep the report a draft. Measure text and priorities . The reports use InverseAudit’s text for each kind of measure: its comfort, other non-energy and O&amp;M impacts and, at Level 1, the system it changes. Under Measures and package, the auditor can replace that text for this building, and at Level 1 a measure’s priority. The measure summary with Low, Medium and High bands and a priority is Level 1’s form (L1 - EEM Summary). The Level 2 report has the standard’s Level 2 form instead (L2 - EEM Summary), with each measure’s savings, cost, life, ROI and payback. It opens the Recommendations section, as the same table does in the InverseAudit report, where only the non-energy cost savings column is left out. The comfort and other non-energy impacts are in the Level 2 report’s Other impacts and planned dates table. ",
+    "content": "The qualified energy auditor fills in the Site visit tab after visiting the building. Its sections are listed on the left, each with how many of its entries are done: . | Site visit and interviews - The dates, who was on site and whether the qualified energy auditor was one of them, the areas and systems visited, what was checked, the interviews, operation and maintenance observations, and the main findings for the Executive summary. | Items to verify - What the owner or operator provided and what the calibration found, in the usual audit order, under three headings: Envelope (the roof, exterior walls, exposed floor over open parking only, fenestration and air leakage), HVAC (the operating hours, setpoints, heating, cooling, fans and supply air, outside air, and pumps when the model has them) and Water heating, lighting, loads (water heating, lighting, and plug and process loads). Type what they gave you (drawings, BAS printouts, interviews) in Provided. With monthly bills it starts from the Systems dialog, and reset to the Systems dialog puts that value back. Provided is for the report only: it doesn’t change the model. Tick Confirmed when the site visit agrees with the model, or write what was found under Found: on site, in drawings or in interviews. A ticked item’s figures print as Modeled, verified. An unticked item’s figures print as Modeled, verify while the report is a draft, and as Modeled once it isn’t. In the PDF, an item with nothing provided, not confirmed, nothing found and no Differs note is left out; its figures still print in their own section, marked Modeled, verify (or Modeled). Once the report is no longer a draft, the PDF heads the table Calibrated model compared with the building instead of Items to verify on site, since what was found can come from drawings and interviews as well as the site visit. Recalibrating clears the ticks, since the calibrated values can change; what you wrote is kept. | Facility and contacts - Renovations, earlier audits, landmark status, the owner and bill payer, other space types, the occupancy schedule, and the walls on each side of the building. | Envelope, HVAC and Water heating, lighting, loads - What the model can’t know, such as construction, condition, controls and nameplates. | Equipment inventory - The units installed, one row for each unit or group of identical units. | Utility accounts and rates - Account and meter numbers, and the tariffs; what the building generates and exports (see On-site generation and export); and, when a utility’s bills don’t match the model, the Calibration follow-up (see When a utility’s bills don’t match the model). | Measures and package - The review with the owner, planned dates, reasons for measures not evaluated, funding, O&amp;M and M&amp;V costs, and the assessment of solar PV and combined heat and power. | Compliance page - Whether the project must meet ASHRAE Standard 211, the building owner, the auditor and their qualification, and the dates the Level 1 and Level 2 audits were completed. A date left empty prints as the Assessment Date, the day the audit is posted. | . Each entry saves when you leave it. For tables, click Add a row to add a row and × to remove one. The entries lock while the audit is posted, and only the building’s analyzer can change them. The number on the tab is how many entries are still empty. An entry left empty isn’t printed, and neither is its title. A table or column with nothing else in it is left out too. The exception is the compliance form (Form A): it keeps all its lines, blank where nothing is entered, so it can be filled in by hand. Who visits and who analyzes . Standard 211 has the qualified energy auditor walk the building (ASHRAE Interpretation IC 211-2018-1). Others can visit too, and someone else can analyze the data. Under Site visit and interviews, list everyone in Who was on site, with their roles, and answer Qualified energy auditor on site. No keeps the report a draft, and the compliance form says the auditor wasn’t on site. The auditor named on the Compliance page signs the cover. When the building’s analyzer is someone else, the cover adds Energy analysis under Prepared by, with the analyzer’s name and credential from their profile, and the audit overview and the Facility description’s contacts list them as the energy analyst. The analyzer counts as the auditor when their name is in the Compliance page’s auditor entry. Narratives . Envelope, HVAC and Water heating, lighting, loads each have narratives for describing the building as found, for example “Systems installed” for the HVAC. They’re optional, so a narrative left empty doesn’t keep the report a draft. Measure text and priorities . The reports use InverseAudit’s text for each kind of measure: its comfort, other non-energy and O&amp;M impacts and, at Level 1, the system it changes. Under Measures and package, the auditor can replace that text for this building, and at Level 1 a measure’s priority. The measure summary with Low, Medium and High bands and a priority is Level 1’s form (L1 - EEM Summary). The Level 2 report has the standard’s Level 2 form instead (L2 - EEM Summary), with each measure’s savings, cost, life, ROI and payback. It opens the Recommendations section, as the same table does in the InverseAudit report, where only the non-energy cost savings column is left out. The comfort and other non-energy impacts are in the Level 2 report’s Other impacts and planned dates table. ",
     "url": "/audit/ashrae-level-2/#the-site-visit-tab",
     
     "relUrl": "/audit/ashrae-level-2/#the-site-visit-tab"
   },"9": {
     "doc": "The ASHRAE Level 1 and Level 2 reports",
     "title": "What the report adds",
-    "content": "| Where | What | . | Cover | The Standard 211 Level 2 title, the site visit date, the energy analyst when not the auditor, and the auditor’s statement | . | After the cover | The compliance form (Form A) | . | Executive summary | An audit overview at the top: scope, energy data, method, key dates, contacts, energy use and the recommended package | . | New sections after the Executive summary | Site visit and interviews, Facility description, Building envelope, HVAC systems, Water heating, lighting and other loads and Equipment inventory | . | Analysis | Opens with energy use by end use with all fuels, before and after the measures, then the baseline’s electricity use by end use (when the building also uses another fuel) and the End-use breakdown of each fuel with each end use’s peak kW, in place of InverseAudit’s electricity end-use charts and tables. Ends with Renewable and distributed energy. The utility rates are in Historical energy use | . | Recommendations | The Level 2 measure summary (the standard’s L2 - EEM Summary) at the top, in place of InverseAudit’s recommendations table, then the measure write-ups, the review with the owner, the cost breakdown (material, labor and markup), the other impacts and planned dates, measures considered but not recommended, the savings by measure and end use with the QA/QC check, the recommended package, where the savings come from, measurement and verification, and measures for a Level 3 analysis | . | Utility analysis | Historical energy use (accounts, rates, the measured data and the benchmark) and Calibration results. A bill whose cost isn’t on the meter data is estimated in grey at the average rate: the year’s cost ÷ use at the building’s rates. InverseAudit’s EUI and costs by year come first only when the building has more than one year of data | . Each figure is marked with where it comes from: Model (the building’s inputs and model), Modeled, verify (estimated by the calibration, for the auditor to check), Modeled, verified (ticked Confirmed under Items to verify), Calculated, or Auditor. “Verify” is for drafts: once the report is no longer a draft, a figure nobody ticked prints as Modeled. Equipment as the model’s totals . The calibrated model simplifies the building’s geometry and systems; for example, it may have one air handler per floor. So the report gives equipment as the model’s totals, such as the total cooling capacity, supply air and fan power. The auditor lists the units actually installed in the equipment inventory, and the report adds up their nameplate capacities next to the model’s totals. Figures the standard’s forms ask for . | Space functions - Each space type’s share of the floor area. Hours a week gives the occupied hours entered under Facility and contacts (Occupied hours a week, optional) above the calibrated HVAC hours; without that entry, only the calibrated HVAC hours. | Hours entered with every floor on 24/7 - With monthly data, the hours entered under Systems are the occupied hours when every floor runs 24/7. Hours a week shows them as Occupied, entered, and Operating schedules as Occupancy, entered. When the site visit’s Occupied hours a week differs from them by more than 15%, HVAC operating hours under Items to verify says so: update the hours in Systems and recalibrate, since monthly bills can’t correct them. | Walls - The below-grade walls and the basement floor (or, without a basement, the floor on grade) in separate rows, from the model’s surfaces. | Annual summary - Each energy source’s unit rate: its annual cost ÷ its annual use, in grey when estimated. | End-use breakdown (Level 2) - The rows use the model’s end-use names, as the rest of InverseAudit does (Interior Lighting, Space Cooling, Ventilation, Pumps, Plug Load and so on), and so do the reports’ end-use charts and the QA/QC check. Plug Load notes the elevators and other loads the site visit lists, which the model doesn’t separate. A water heater found on site that the model doesn’t have gets a Domestic Hot Water row with a dash and what was found; add it under Systems to model its use. Nothing is estimated for either. | . When a utility’s bills don’t match the model . Sometimes the calibrated model can’t match a utility’s meter data, even though it reflects the building as documented. The model is still calibrated: the report says the difference is outside ASHRAE Guideline 14 and that the building as documented doesn’t explain it, for the owner to check: . | Natural gas or another fuel - when the year’s total of the bills and the model’s, over the same billing periods and with the same weather, differ by more than 5%. | Electricity - when the NMBE is outside the ASHRAE Guideline 14 limit: ±5% for monthly bills, ±10% for hourly data. | . The audit overview’s Method names the utility, and the executive summary says what its bills show against the model, with finding out why as the first next step. Under Calibration results, a section for the utility lists its bills against the model, points out where most of the difference falls and any bill with an unusual period (under 20 or over 40 days), and gives the possible causes and what to check. The utility’s use, end uses and savings in the report are from the model. When the bills are higher than the model, the section also gives what the excess costs a year at the building’s average rate. The Site visit tab then has an optional Calibration follow-up entry under Utility accounts and rates, for what was checked and the owner’s answer. It prints in that section. ",
+    "content": "| Where | What | . | Cover | The Standard 211 Level 2 title, the site visit date, the energy analyst when not the auditor, and the auditor’s statement | . | After the cover | The compliance form (Form A) | . | Executive summary | An audit overview at the top: scope, energy data, method, key dates, contacts, energy use and the recommended package | . | New sections after the Executive summary | Site visit and interviews, Facility description, Building envelope, HVAC systems, Water heating, lighting and other loads and Equipment inventory | . | Analysis | Opens with energy use by end use with all fuels, before and after the measures, then the baseline’s electricity use by end use (when the building also uses another fuel) and the End-use breakdown of each fuel with each end use’s peak kW, in place of InverseAudit’s electricity end-use charts and tables. Ends with Renewable and distributed energy. The utility rates are in Historical energy use | . | Recommendations | The Level 2 measure summary (the standard’s L2 - EEM Summary) at the top, in place of InverseAudit’s recommendations table, then the measure write-ups, the review with the owner, the cost breakdown (material, labor and markup), the other impacts and planned dates, measures considered but not recommended, the savings by measure and end use with the QA/QC check, the recommended package, where the savings come from, measurement and verification, and measures for a Level 3 analysis | . | Utility analysis | Historical energy use (accounts, rates, the measured data and the benchmark) and Calibration results. A bill whose cost isn’t on the meter data is estimated in grey at the average rate: the year’s cost ÷ use at the building’s rates. InverseAudit’s EUI and costs by year come first only when the building has more than one year of data | . Each figure is marked with where it comes from: Model (the building’s inputs and model), Modeled, verify (estimated by the calibration, for the auditor to check), Modeled, verified (ticked Confirmed under Items to verify), Calculated, or Auditor. “Verify” is for drafts: once the report is no longer a draft, a figure nobody ticked prints as Modeled. Equipment as the model’s totals . The calibrated model simplifies the building’s geometry and systems; for example, it may have one air handler per floor. So the report gives equipment as the model’s totals, such as the total cooling capacity, supply air and fan power. The auditor lists the units actually installed in the equipment inventory, and the report adds up their nameplate capacities next to the model’s totals. Figures the standard’s forms ask for . | Space functions - Each space type’s share of the floor area. Hours a week gives the occupied hours entered under Facility and contacts (Occupied hours a week, optional) above the calibrated HVAC hours; without that entry, only the calibrated HVAC hours. | Hours entered with every floor on 24/7 - With monthly data, the hours entered under Systems are the occupied hours when every floor runs 24/7. Hours a week shows them as Occupied, entered, and Operating schedules as Occupancy, entered. When the site visit’s Occupied hours a week differs from them by more than 15%, HVAC operating hours under Items to verify says so: update the hours in Systems and recalibrate, since monthly bills can’t correct them. | Walls - The below-grade walls and the basement floor (or, without a basement, the floor on grade) in separate rows, from the model’s surfaces. | Annual summary - Each energy source’s unit rate: its annual cost ÷ its annual use, in grey when estimated. On-site generation and export are on their own rows; see below. | . On-site generation and export . Under Utility accounts and rates, the Site visit tab has two optional entries for every building: . | On-site generation - One row for each system that makes energy on site in the report’s year: solar PV, a wind turbine, combined heat and power, solar hot water or another. Enter its size, its output in the year with the units (kWh, therm, kBtu or MMBtu), and where the figure comes from, such as the inverter’s portal or a generation meter. Leave the table empty if the building has none. | Electricity exported in the year - The kWh sent to the grid, from the utility’s net metering statements. | . With solar, the electricity data is taken as the net meter’s: what was bought less what was exported. The calibration reads interval data and monthly bills the same way when the meter data’s Solar array capacity box is filled in. So in the Annual summary: . | The Electricity row stays the net figure. When an export is entered, the line under it gives what was imported and exported, and the total row reads Imported total, less exported. | Each system entered and the export get their own row, with their MMBtu. They’re the year’s figures, so their weather-normalized column shows a dash. | The Site EUI is the net figure. The Building EUI (with on-site generation) adds what was generated: (net + generated) ÷ the floor area, measured only. It’s printed only when something is generated; without on-site generation it would equal the site EUI. | . The End-use breakdown adds the electricity generated back to the measured total before the difference, so the model is checked against what the building used. Renewable and distributed energy shows the array’s size and its output as entered. When the meter data has a Solar array capacity but no solar PV output is entered, the report prints output not entered in those places, and while the report must meet Standard 211 it stays a draft until the output is entered. | End-use breakdown (Level 2) - The rows use the model’s end-use names, as the rest of InverseAudit does (Interior Lighting, Space Cooling, Ventilation, Pumps, Plug Load and so on), and so do the reports’ end-use charts and the QA/QC check. Plug Load notes the elevators and other loads the site visit lists, which the model doesn’t separate. A water heater found on site that the model doesn’t have gets a Domestic Hot Water row with a dash and what was found; add it under Systems to model its use. Nothing is estimated for either. | . When a utility’s bills don’t match the model . Sometimes the calibrated model can’t match a utility’s meter data, even though it reflects the building as documented. The model is still calibrated: the report says the difference is outside ASHRAE Guideline 14 and that the building as documented doesn’t explain it, for the owner to check: . | Natural gas or another fuel - when the year’s total of the bills and the model’s, over the same billing periods and with the same weather, differ by more than 5%. | Electricity - when the NMBE is outside the ASHRAE Guideline 14 limit: ±5% for monthly bills, ±10% for hourly data. | . The audit overview’s Method names the utility, and the executive summary says what its bills show against the model, with finding out why as the first next step. Under Calibration results, a section for the utility lists its bills against the model, points out where most of the difference falls and any bill with an unusual period (under 20 or over 40 days), and gives the possible causes and what to check. The utility’s use, end uses and savings in the report are from the model. When the bills are higher than the model, the section also gives what the excess costs a year at the building’s average rate. The Site visit tab then has an optional Calibration follow-up entry under Utility accounts and rates, for what was checked and the owner’s answer. It prints in that section. ",
     "url": "/audit/ashrae-level-2/#what-the-report-adds",
     
     "relUrl": "/audit/ashrae-level-2/#what-the-report-adds"
@@ -1183,579 +1183,586 @@
     "relUrl": "/baseline/meter-data/#natural-gas-and-fuel-oil"
   },"169": {
     "doc": "Meter data",
+    "title": "Solar panels",
+    "content": "If the building has solar panels, enter the array’s size in Solar array capacity, below the data on the Electricity (hourly data) or Electricity (monthly data) tab. Leave it blank if there are none. With solar panels, the utility’s meter measures what the building bought less what it sent back to the grid, not what it used. Enter each bill’s net kWh. The calibration then puts the array in the model and matches the model’s use less the array’s output to the meter data, so the building’s own use isn’t taken as the net: . | Hourly data - The calibration finds the array’s size, between half and all of the capacity, from the hourly data. | Monthly data - Monthly bills can’t tell the panels from the building’s loads, so the array’s size is fixed: the capacity less 14%, PVWatts’ default losses for soiling, wiring, shading and downtime. It faces south at a 20° tilt. | . Without a capacity, the model has no panels, and the net is calibrated as if it were all the building used. Changing the capacity sends the building back to preparation, so run the calibration again. The audit report’s Renewable Energy section shows the model’s solar output. The ASHRAE reports take the measured output from the Site visit tab. ",
+    "url": "/baseline/meter-data/#solar-panels",
+    
+    "relUrl": "/baseline/meter-data/#solar-panels"
+  },"170": {
+    "doc": "Meter data",
     "title": "Time stamps and daylight saving time",
     "content": "An interval data file is timed either by the clock, which moves an hour for daylight saving time, or in standard time all year. The calibration lines the model’s hours up with the readings, so it needs to know which. The Time stamps box on the Electricity (hourly data) tab shows what InverseAudit found, and you can change it: . | Detect from the readings - InverseAudit compares the building’s weekday start and stop in the weeks before and after each clock change. If they stay at the same hours, the readings follow the clock; if they move an hour, they’re in standard time. Readings without a clear working day are taken as following the clock, as most utilities’ files are. Leave Green Button files on this choice: they’re moved to standard time when imported. | Follow the clock (daylight saving time) or Standard time all year - Choose one when you know how your utility times its files. | . The box appears only where the clocks change. Your choice is kept when you import the interval data again. Changing it sends the building back to preparation, so run the calibration again. ",
     "url": "/baseline/meter-data/#time-stamps-and-daylight-saving-time",
     
     "relUrl": "/baseline/meter-data/#time-stamps-and-daylight-saving-time"
-  },"170": {
+  },"171": {
     "doc": "Meter data",
     "title": "Missing data and outliers",
     "content": "Treat readings that don’t represent actual energy use as missing data. Up to 2,500 hours of data points can be missing, and the data must cover at least 9 months. To exclude readings, edit the file in Excel or any text editor and either: . | remove the entire row, including the date, or | fill the readings with zeros or blanks, keeping the dates. | . The examples below are all acceptable in a CSV (comma-separated values) file. For Green Button data, use an XML editor. . ",
     "url": "/baseline/meter-data/#missing-data-and-outliers",
     
     "relUrl": "/baseline/meter-data/#missing-data-and-outliers"
-  },"171": {
+  },"172": {
     "doc": "Meter data",
     "title": "If something goes wrong",
     "content": "My interval data file won't import Check that the file matches one of the supported data formats, and that it covers at least 9 months with no more than 2,500 missing hours. If it still won’t import, contact support and attach the file. The annual electricity use looks doubled or halved The file’s unit was probably read as kW instead of kWh, or the other way around. Put the unit in the file as described in Supported data formats. In summer, the model's hours are an hour off the readings On the calibration’s heat map, the calibrated model’s working day starts an hour earlier or later than the measured one while daylight saving time is on. Set Time stamps on the Electricity (hourly data) tab to how your utility times its files, save, and run the calibration again. See Time stamps and daylight saving time. ",
     "url": "/baseline/meter-data/#if-something-goes-wrong",
     
     "relUrl": "/baseline/meter-data/#if-something-goes-wrong"
-  },"172": {
+  },"173": {
     "doc": "Meter data",
     "title": "Related",
     "content": ". | Supported data formats - Green Button and CSV layouts, kW vs kWh | Check inputs and run calibration - After all four cards are done | . ",
     "url": "/baseline/meter-data/#related",
     
     "relUrl": "/baseline/meter-data/#related"
-  },"173": {
+  },"174": {
     "doc": "Quick start with the Demo Building",
     "title": "Quick start with the Demo Building",
     "content": "Every new account includes a Demo Building: an office building with a year of hourly electricity data, already calibrated. Use it to see the whole workflow before you enter your own building. For: New usersTakes: About 20 minutesWhere: Home, then Analysis . You’re signed in. You don’t need any data of your own yet. ",
     "url": "/start/quick-start/",
     
     "relUrl": "/start/quick-start/"
-  },"174": {
+  },"175": {
     "doc": "Quick start with the Demo Building",
     "title": "Steps",
     "content": ". | Pin it. On Home, look under Pinned buildings. If the Demo Building isn’t there, open the Buildings tab and turn on its Pin switch. Benchmarking and Energy Auditing only list pinned buildings. | Look at the inputs. Click the Demo Building’s four cards: Meter data, Geometry, Systems and Rates. Each opens the window you’ll fill in for your own building. Close each one with Close or Cancel to keep the demo as it is. | Check the calibration. Click the Demo Building’s card, then open the Stats tab in the Building setup panel. CV(RMSE) and NMBE show how closely the model matches the meter data, and both are within the ASHRAE Guideline 14 limits. | Open the benchmark. In the left menu, choose Analysis › Benchmarking, then pick the Demo Building at the top. Read its scores, then the End uses tab to see how much energy it uses above a code-compliant version of itself. | Try some measures. Choose Analysis › Energy Auditing. In the Measures panel, each parameter shows the building’s existing value next to the energy code value. Change a few values, for example the roof R-value or the lighting power density, and click Calculate to see the savings. | Update the report. Click Update to refresh the report with the new results, then read the Summary, Analysis and Recommendations tabs. Updating runs a simulation for each measure and can take several minutes. | . The Demo Building is already calibrated. Don’t click Calibration complete in the Building setup panel: rerunning the calibration deletes its benchmark and energy audit results. ",
     "url": "/start/quick-start/#steps",
     
     "relUrl": "/start/quick-start/#steps"
-  },"175": {
+  },"176": {
     "doc": "Quick start with the Demo Building",
     "title": "What you’ll see next",
     "content": "The summary cards at the top of the Energy Auditing page show the new site EUI, cost savings, payback and net project budget. You can change the measures and calculate again as often as you like. There’s no need to Post the Demo Building, since posting shares a report with your clients. When you’re ready, add your own building. Check What you need first. ",
     "url": "/start/quick-start/#what-youll-see-next",
     
     "relUrl": "/start/quick-start/#what-youll-see-next"
-  },"176": {
+  },"177": {
     "doc": "Quick start with the Demo Building",
     "title": "Related",
     "content": ". | Check inputs and run calibration - What the Stats tab shows | Understand the benchmark - Scores and the energy use gap | Summary cards and the Measures panel - The Energy Auditing page | Calculate, update and post - The full audit workflow | . ",
     "url": "/start/quick-start/#related",
     
     "relUrl": "/start/quick-start/#related"
-  },"177": {
+  },"178": {
     "doc": "Rates",
     "title": "Rates",
     "content": "Select the utility rates, so costs, demand charges and incentives are calculated correctly. For: AnalyzerWhere: Home › Rates card . ",
     "url": "/baseline/rates/",
     
     "relUrl": "/baseline/rates/"
-  },"178": {
+  },"179": {
     "doc": "Rates",
     "title": "Steps",
     "content": ". | On Home, click the building’s Rates card to open Utility rates. | Select your utility and service rate for each energy source. If your utility’s rates aren’t available, use the rate from your bills, the default average rate we offer, or your own average rate. The note under each rate says where it comes from. | Click Save changes. | . On a calibrated building, saving changed rates sends the building back to preparation. Check inputs and run the calibration again afterwards. ",
     "url": "/baseline/rates/#steps",
     
     "relUrl": "/baseline/rates/#steps"
-  },"179": {
+  },"180": {
     "doc": "Rates",
     "title": "What you’ll see next",
     "content": "The Rates card no longer shows Pending. When all four cards are done, check inputs and run the calibration. ",
     "url": "/baseline/rates/#what-youll-see-next",
     
     "relUrl": "/baseline/rates/#what-youll-see-next"
-  },"180": {
+  },"181": {
     "doc": "Rates",
     "title": "Rates from your bills",
     "content": "When you import your bills with AI, the import reads each bill’s total cost. With costs for at least 6 months, each rate becomes the bills’ average cost per unit: total cost divided by total use. | Importing bills sets every rate the bills give. It replaces a rate you typed and a utility provider you picked, and the Rates card shows Pending again so you can review it. | Saving the meter data updates only the rates that already come from the bills. | Picking a provider again - The rate note offers Use the bills’ rate to go back to the bills. | . A rate from the bills is an average, so like the average rates below it has no demand charges. Pick your utility provider for its exact rate schedule, with demand charges and seasons. Check Inputs warns when a rate you entered is more than 25% off what the bills cost. Savings are priced at the rate on this card, so a rate far from the bills misprices them. ",
     "url": "/baseline/rates/#rates-from-your-bills",
     
     "relUrl": "/baseline/rates/#rates-from-your-bills"
-  },"181": {
+  },"182": {
     "doc": "Rates",
     "title": "Average rates",
     "content": "With average rates you can still analyze your building, but demand cost savings and utility incentives aren’t calculated. If you can’t find the rate structure you want to use, or you find large discrepancies in a calibrated model, send us your utility name and service rate through Contact support. Your rate will usually be available within a couple of days, and we will let you know when it is ready. ",
     "url": "/baseline/rates/#average-rates",
     
     "relUrl": "/baseline/rates/#average-rates"
-  },"182": {
+  },"183": {
     "doc": "Rates",
     "title": "Related",
     "content": ". | Check inputs and run calibration - When all four cards are done | . ",
     "url": "/baseline/rates/#related",
     
     "relUrl": "/baseline/rates/#related"
-  },"183": {
+  },"184": {
     "doc": "Reports and PDFs",
     "title": "Reports and PDFs",
     "content": "The audit report is built from your calculations and can be downloaded as PDF, in full or by section. Where: Energy Auditing, the report tabs and Download PDF . ",
     "url": "/audit/reports/",
     
     "relUrl": "/audit/reports/"
-  },"184": {
+  },"185": {
     "doc": "Reports and PDFs",
     "title": "The report tabs",
     "content": ". | Summary - Executive Summary and Performance Scores. | Analysis - End-use Analysis, Monthly Costs and Usage, Retrofit Measures, Low-cost Measures, Renewable Energy (when solar PV is included) and Utility Rates. | Recommendations - Energy Conservation Measures and, for US buildings, Carbon Impact of ECMs. | Utility analysis - Utility Consumption, Electricity Consumption and Electricity End-use. Available after the audit is posted. | Site visit - Only with an ASHRAE Level 1 or Level 2 report: the qualified energy auditor’s entries. | . ",
     "url": "/audit/reports/#the-report-tabs",
     
     "relUrl": "/audit/reports/#the-report-tabs"
-  },"185": {
+  },"186": {
     "doc": "Reports and PDFs",
     "title": "The recommendations table",
     "content": "On the Recommendations tab, each row is one measure, calculated on its own, so the rows don’t add up to the totals on the Summary tab. HVAC Scheduling, Building Operation and Space Temperature are calculated one on top of another (see Operations). | Column | Meaning | . | Electricity kWh and kW, Natural Gas therm, Fuel Oil gal, Chilled Water MBtu, Steam MBtu, Water kGal | Annual savings by energy source | . | Cost Savings (A) | Annual cost savings | . | Retrofit Costs (B) | The cost of the measure. See Costs, payback and incentives. | . | Utility Incentives (C) | Incentives found for the measure | . | Net Costs (B-C) | Shown when there are incentives | . | Payback | B ÷ A, or (B - C) ÷ A when there are incentives | . | SIR | Annual cost savings × expected life ÷ net cost. Above 1 means the measure pays for itself over its life. | . In the PDF, the Recommendations section opens with the Energy efficiency measure summary instead. Each measure has its description, energy cost savings, peak kW and energy savings, cost, incentives, life, net cost, simple ROI and payback. Low-cost and no-cost measures (net cost under $5,000) are listed before capital measures. The table ends with the totals of the measures one at a time and with all measures together, the package run. It has no SIR column. The ASHRAE reports use the same table, with the auditor’s non-energy cost savings. After the table, Measure descriptions explains each measure in the same order, low-cost and no-cost measures first, then capital measures. Each one has its name from the table and its short name, its energy cost savings, net cost, payback and life, and three parts: the existing condition, the recommendation, and the implementation, which says how its savings and cost are estimated. The ASHRAE Level 1 and Level 2 reports have them too, after their own measure summary. ",
     "url": "/audit/reports/#the-recommendations-table",
     
     "relUrl": "/audit/reports/#the-recommendations-table"
-  },"186": {
+  },"187": {
     "doc": "Reports and PDFs",
     "title": "Edit the report text",
     "content": "The analyzer can change the text of each report section. Click Edit above the text, or double-click the text, make your changes with the toolbar, then click Save (or press Ctrl+S). One text is open at a time. Cancel (or Esc) closes it without saving, and asks first if you changed it. Reset text removes the text from the report. If the text can’t be saved, it stays open with the reason; Copy text copies it so your changes aren’t lost. While the audit is posted, the text is read-only until you unpost it. Update keeps your edits. Run AI analysis rewrites the text of every section and replaces them. ",
     "url": "/audit/reports/#edit-the-report-text",
     
     "relUrl": "/audit/reports/#edit-the-report-text"
-  },"187": {
+  },"188": {
     "doc": "Reports and PDFs",
     "title": "Download a PDF",
     "content": ". | Click Update first, so the PDF includes the latest results. | Click Download PDF at the top of the page. | Choose Full report, Cover page, Executive summary, Benchmarking, Analysis, Recommendations, Utility analysis, for US buildings Appendix A: ESG/carbon, Appendix B: Carbon impact of measures, or, once savings tracking has measured a year, Measured savings. | . Benchmarking follows the Executive summary in the full report. It has the Benchmarking page’s results as the Benchmarking PDF prints them: the ENERGY STAR score, the operational and asset scores, the energy cost against the energy code and the end-use benchmarking, with the page’s analyses. It leaves out the building’s facts and the model fit, which the Executive summary and Appendix A give. With an ASHRAE Level 1 or Level 2 report, the menu has Cover and compliance instead of Cover page, and also Site visit and facility, but not Benchmarking or Appendix B. Full report says how many site visit items are still open. The file’s name starts with the report type, InverseAudit, ASHRAE Level 1 or ASHRAE Level 2, then the part and the building, for example ASHRAE Level 2 Summary_Demo Building_20261103.pdf. Measured savings keeps its own name, MeasuredSavings_. ",
     "url": "/audit/reports/#download-a-pdf",
     
     "relUrl": "/audit/reports/#download-a-pdf"
-  },"188": {
+  },"189": {
     "doc": "Reports and PDFs",
     "title": "Export to BuildingSync",
-    "content": "BuildingSync is DOE’s standard format for commercial energy audit data. DOE’s Audit Template imports it, and New York City (Local Law 87), San Francisco and other cities take energy audits through Audit Template. DOE also requires software that uses BuildingSync for commercial audits paid for by the state Energy Efficiency Revolving Loan Funds. To export the audit, click Update first, then Download PDF › BuildingSync XML. Only the building’s owner and analyzer have it. In Audit Template report, enter the report the audit is filed under, named as in Audit Template’s New Audit Report menu, for example San Francisco Report. You can also click one of the names below the box. Then click Download. Audit Template won’t import the file without a report, so leave it empty only for other programs. The name is remembered for the building in your browser. The file holds: . | The building - Address, UBID, climate zone, occupancy type, floors, floor area, window-to-wall ratio, year built and occupied hours, with the last audit, last renovation and landmark status from the Site visit tab. | Its schedules - The calibrated model’s occupied and HVAC hours for weekdays, weekends and holidays, and its weekday lighting and equipment use by hour. | Its systems - The calibrated model’s HVAC system, with its boiler or chiller, pumps, supply fan, ducts and economizer, plus lighting, plug loads, the water heater, walls, roof, windows and foundation. The Site visit tab adds what you found: the year installed, condition, quantity and controls, lamps and ballasts, doors and air tightness. | Energy use - The meter data month by month (use, cost, peak and load factor), the measured year by energy source, each utility’s rate, account and meter numbers, and the calibrated model’s use, cost and end uses. | The measures - Each one with its category, description, savings by energy source, cost savings, peak demand reduction, cost, incentive, life and payback, and all of them together with the costs and funding from the Site visit tab. | The audit - Its ASHRAE level, its dates and its contacts from the Site visit tab: the qualified energy auditor named on the Compliance page, with their certification, and the owner and bill payer. When the building’s analyzer isn’t that auditor, the analyzer comes over as a contributor. Telephone numbers go in as 555-555-5555, the only form BuildingSync takes; one that isn’t a 10-digit number is left out. | . The Site visit tab’s entries come only with an ASHRAE Level 1 or Level 2 report. With the InverseAudit report, the file says what that report says: no ASHRAE level, no site visit and none of the Site visit tab’s entries, even ones kept from an ASHRAE report chosen before, and the building’s analyzer is the only contact. Audit Template then finds the audit incomplete, so for a Standard 211 audit choose an ASHRAE report under Report before you export. To bring it into Audit Template, use Import Buildings › Import BuildingSync XML there, then check and complete the audit before you submit it. Audit Template’s Level 2 checks ask for more than InverseAudit holds. You fill those in there: each measure’s start and end dates and its own M&amp;V, maintenance, disposal and funding figures, the fan efficiency, the doors’ frames and glazing, the auditor’s certificate number, and the roof type of a metal or shingle roof. A built-up roof and the walls come over with their type when the Site visit tab’s roof and wall construction give it, for example Built-up with metal deck or Brick/stone on steel frame. The more of the Site visit tab you complete, the less is left to fill in. The file writes the meter data, the energy sources, the end uses and the measures in the form Audit Template reads them. Each measure arrives as a package of its own, with its savings calculated on its own, so Audit Template’s total adds the measures up one at a time. The end uses are the calibrated model’s, with typical weather. The target site EUI comes over only when the Site visit tab has the owner’s target. The meters are sent as the building’s own, not shared with other buildings; if one is shared, change it in Audit Template. A month without a bill cost gets the estimate at the building’s average rate, as in the report. The UBID is the one in the building’s UBID box. If that box holds something that isn’t a UBID, the file has the UBID calculated from the footprint, and that value as a separate building ID. Audit Template shows the UBID as the building’s Unique Building ID (UBID). The benchmark Audit Template receives is the report’s site EUI, with Other: InverseAudit as its source. An energy source without bills is counted at the calibrated model’s year, as in the report. ",
+    "content": "BuildingSync is DOE’s standard format for commercial energy audit data. DOE’s Audit Template imports it, and New York City (Local Law 87), San Francisco and other cities take energy audits through Audit Template. DOE also requires software that uses BuildingSync for commercial audits paid for by the state Energy Efficiency Revolving Loan Funds. To export the audit, click Update first, then Download PDF › BuildingSync XML. Only the building’s owner and analyzer have it. In Audit Template report, enter the report the audit is filed under, named as in Audit Template’s New Audit Report menu, for example San Francisco Report. You can also click one of the names below the box. Then click Download. Audit Template won’t import the file without a report, so leave it empty only for other programs. The name is remembered for the building in your browser. The file holds: . | The building - Address, UBID, climate zone, occupancy type, floors, floor area, window-to-wall ratio, year built and occupied hours, with the last audit, last renovation and landmark status from the Site visit tab. | Its schedules - The calibrated model’s occupied and HVAC hours for weekdays, weekends and holidays, and its weekday lighting and equipment use by hour. | Its systems - The calibrated model’s HVAC system, with its boiler or chiller, pumps, supply fan, ducts and economizer, plus lighting, plug loads, the water heater, walls, roof, windows and foundation. The Site visit tab adds what you found: the year installed, condition, quantity and controls, lamps and ballasts, doors and air tightness. | Energy use - The meter data month by month (use, cost, peak and load factor), the measured year by energy source, each utility’s rate, account and meter numbers, and the calibrated model’s use, cost and end uses. | The measures - Each one with its category, description, savings by energy source, cost savings, peak demand reduction, cost, incentive, life and payback, and all of them together with the costs and funding from the Site visit tab. | The audit - Its ASHRAE level, its dates and its contacts from the Site visit tab: the qualified energy auditor named on the Compliance page, with their certification, and the owner and bill payer. When the building’s analyzer isn’t that auditor, the analyzer comes over as a contributor. Telephone numbers go in as 555-555-5555, the only form BuildingSync takes; one that isn’t a 10-digit number is left out. | . The Site visit tab’s entries come only with an ASHRAE Level 1 or Level 2 report. With the InverseAudit report, the file says what that report says: no ASHRAE level, no site visit and none of the Site visit tab’s entries, even ones kept from an ASHRAE report chosen before, and the building’s analyzer is the only contact. Audit Template then finds the audit incomplete, so for a Standard 211 audit choose an ASHRAE report under Report before you export. To bring it into Audit Template, use Import Buildings › Import BuildingSync XML there, then check and complete the audit before you submit it. Audit Template’s Level 2 checks ask for more than InverseAudit holds. You fill those in there: each measure’s start and end dates and its own M&amp;V, maintenance, disposal and funding figures, the fan efficiency, the doors’ frames and glazing, the auditor’s certificate number, and the roof type of a metal or shingle roof. A built-up roof and the walls come over with their type when the Site visit tab’s roof and wall construction give it, for example Built-up with metal deck or Brick/stone on steel frame. The more of the Site visit tab you complete, the less is left to fill in. The file writes the meter data, the energy sources, the end uses and the measures in the form Audit Template reads them. Each measure arrives as a package of its own, with its savings calculated on its own, so Audit Template’s total adds the measures up one at a time. The end uses are the calibrated model’s, with typical weather. The target site EUI comes over only when the Site visit tab has the owner’s target. The meters are sent as the building’s own, not shared with other buildings; if one is shared, change it in Audit Template. A month without a bill cost gets the estimate at the building’s average rate, as in the report. The UBID is the one in the building’s UBID box. If that box holds something that isn’t a UBID, the file has the UBID calculated from the footprint, and that value as a separate building ID. Audit Template shows the UBID as the building’s Unique Building ID (UBID). The benchmark Audit Template receives is the report’s site EUI, with Other: InverseAudit as its source. An energy source without bills is counted at the calibrated model’s year, as in the report. The measured year’s totals include the Site visit tab’s on-site generation and export: the building’s energy use adds the generation to the site energy use, and the imported energy adds the export back. When the meter data has a solar array but no solar PV output is entered, the building’s energy use and the generation are left out. ",
     "url": "/audit/reports/#export-to-buildingsync",
     
     "relUrl": "/audit/reports/#export-to-buildingsync"
-  },"189": {
+  },"190": {
     "doc": "Reports and PDFs",
     "title": "Related",
     "content": ". | Calculate, update and post - Refresh the report before downloading | The ASHRAE Level 1 and Level 2 reports - The reports for programs that ask for an ASHRAE Standard 211 audit | . ",
     "url": "/audit/reports/#related",
     
     "relUrl": "/audit/reports/#related"
-  },"190": {
+  },"191": {
     "doc": "Roles and the analyzer",
     "title": "Roles and the analyzer",
     "content": "The subscriber decides who runs the analysis on a building, and can hand the building over to someone else. For: SubscriberWhere: Home › Building setup › Team . | The person is in your contacts. | They have an InverseAudit account with that email. If not, invite them. | . ",
     "url": "/share/roles/",
     
     "relUrl": "/share/roles/"
-  },"191": {
+  },"192": {
     "doc": "Roles and the analyzer",
     "title": "Assign an analyzer",
     "content": ". | On Home, click the building’s card, then open the Team tab in the Building setup panel. | Click Assign Analyzer, choose the contact under Select a contact, and click Confirm. | . The contact becomes the analyzer and gets an email about it. The Analysis Team list shows you as Subscriber and them as Analyzer. From then on, only the analyzer can edit the building’s data, run the calibration and work on the energy audit. You see those parts in view-only mode. ",
     "url": "/share/roles/#assign-an-analyzer",
     
     "relUrl": "/share/roles/#assign-an-analyzer"
-  },"192": {
+  },"193": {
     "doc": "Roles and the analyzer",
     "title": "Remove the analyzer",
     "content": "In the Analysis Team list, open the … menu next to the analyzer and choose Remove, then confirm with Remove Analyzer. You become the analyzer again and have full access. ",
     "url": "/share/roles/#remove-the-analyzer",
     
     "relUrl": "/share/roles/#remove-the-analyzer"
-  },"193": {
+  },"194": {
     "doc": "Roles and the analyzer",
     "title": "Transfer ownership",
     "content": ". | On the Team tab, click Transfer Ownership. | In the dialog, choose the New owner from your contacts, then click Transfer Ownership. | . The new owner also becomes the analyzer. You lose access to the building, it is no longer shared with its client, and only the new owner can transfer it back. ",
     "url": "/share/roles/#transfer-ownership",
     
     "relUrl": "/share/roles/#transfer-ownership"
-  },"194": {
+  },"195": {
     "doc": "Roles and the analyzer",
     "title": "Related",
     "content": ". | Contacts and clients | Cancel a subscription - Only the subscriber can cancel | . ",
     "url": "/share/roles/#related",
     
     "relUrl": "/share/roles/#related"
-  },"195": {
+  },"196": {
     "doc": "Scores",
     "title": "Scores",
     "content": "What the ENERGY STAR, operational and asset scores and the energy cost comparison mean, and how to read them. For: Everyone with access to the buildingWhere: Analysis › Benchmarking . On this page . | ENERGY STAR score | Operational and asset scores | Energy cost vs. energy code | Related | . ",
     "url": "/benchmark/scores/",
     
     "relUrl": "/benchmark/scores/"
-  },"196": {
+  },"197": {
     "doc": "Scores",
     "title": "ENERGY STAR score",
     "content": "The ENERGY STAR score rates your building’s overall energy performance on a 1 to 100 scale, reflecting its physical assets, how it’s operated and how it’s used. A score of 50 is the median: lower is worse than similar buildings nationwide, and higher is better. It helps you decide which buildings to improve first.1 . The card shows your building’s score and site EUI next to the portfolio median (a score of 50) and its site EUI. The score is from your building’s year of utility data, as ENERGY STAR scores a building: each fuel’s use from its bills or meter data, prorated to a year. A fuel without bills, for example natural gas when you have only electricity data, takes the calibrated model’s use instead. The line under the score says what it’s from, and gives the calibrated model’s own score and site EUI with typical weather. The site EUI uses the modeled floor area. If the bills or the model change, for example after you rerun the calibration, the score is recalculated the next time you open the page. A posted audit keeps the score it was posted with until you unpost it. To calculate the score for a different property type, choose it under ENERGY STAR property type and click the refresh button next to it. Some building types aren’t covered by ENERGY STAR Portfolio Manager, and no score is shown for them. ",
     "url": "/benchmark/scores/#energy-star-score",
     
     "relUrl": "/benchmark/scores/#energy-star-score"
-  },"197": {
+  },"198": {
     "doc": "Scores",
     "title": "Operational and asset scores",
     "content": "The operational score and the asset score work like the ENERGY STAR score: 50 means the same energy use as the reference, a lower score is worse, and a higher score is better. Both compare your building with a version of itself rather than with other buildings, so they show which side to work on: how the building is run, or the building itself. | Operational score - Compares your building with the same building run on the typical schedules and setpoints for its building type (ASHRAE Standard 90.1-2007 User’s Manual). For example, if an office building runs longer than the typical weekday schedule, its operational score is lower than 50. Operational score = 100 - 50 × A / B | Asset score - Similar to the miles-per-gallon (MPG) rating used for cars. It compares your building with the same building built to the selected energy code, on its own schedules: insulation, windows, lighting power, and heating, cooling and water heating efficiencies. Asset score = 100 - 50 × A / C | . A, B and C are the three compared scenarios, each as a site EUI in kBtu/ft². Scores range from 0 to 100: using 20% less than the reference scores 60, and 20% more scores 40. All three models run with the same typical-year weather, so the weather doesn’t move the scores. For what each model changes, the rounding, a worked example and the scores after the retrofit, see How scores are calculated. ",
     "url": "/benchmark/scores/#operational-and-asset-scores",
     
     "relUrl": "/benchmark/scores/#operational-and-asset-scores"
-  },"198": {
+  },"199": {
     "doc": "Scores",
     "title": "Energy cost vs. energy code",
     "content": "Current performance vs. energy code shows how much higher or lower your building’s energy cost is than the code-compliant scenario, and how the current energy cost is split between energy sources. To compare with a different code, click the energy code’s name and choose another one. The results are recalculated, which can take up to 10 seconds. The code currently in force in your state is tagged Current State Code. Only the building’s analyzer can change the code. ",
     "url": "/benchmark/scores/#energy-cost-vs-energy-code",
     
     "relUrl": "/benchmark/scores/#energy-cost-vs-energy-code"
-  },"199": {
+  },"200": {
     "doc": "Scores",
     "title": "Related",
     "content": ". | Scenarios and the energy use gap - Where the extra energy goes | How scores are calculated - The models behind the scores | . | www.energystar.gov. &#8617; . | . ",
     "url": "/benchmark/scores/#related",
     
     "relUrl": "/benchmark/scores/#related"
-  },"200": {
+  },"201": {
     "doc": "Sign in and your profile",
     "title": "Sign in and your profile",
     "content": "How to sign in as an energy professional or as a client, and where to change your profile, email and password. For: EveryoneWhere: Sign-in page, and your name at the top right . ",
     "url": "/account/sign-in-and-profile/",
     
     "relUrl": "/account/sign-in-and-profile/"
-  },"201": {
+  },"202": {
     "doc": "Sign in and your profile",
     "title": "Sign in",
     "content": ". | On Sign in to InverseAudit, choose how you use InverseAudit: . | I’m reviewing an audit report - For building owners, managers and their teams: read the audits your energy consultant shared with you, see how your building compares, plan the measures and follow the savings. Click Sign in to review. | I’m an energy professional - For energy auditors, engineers and consultants: set up buildings, calibrate their models, benchmark, recommend measures, post audits and track the savings. Click Sign in as a professional. | . | The sign-in form shows your choice at the top: Reviewing an audit report or Energy professional, with a line saying what you’ll see. Click the other side to change it. | Enter your email and password and click Sign in, or click Use Google Account. | . Not sure? If an energy consultant sent you an audit report or invited you to see one, choose I’m reviewing an audit report. The same account can sign in either way, and your choice decides which view opens. It applies to Google sign-in too. If you open the sign-in form directly, it starts on Energy professional. ",
     "url": "/account/sign-in-and-profile/#sign-in",
     
     "relUrl": "/account/sign-in-and-profile/#sign-in"
-  },"202": {
+  },"203": {
     "doc": "Sign in and your profile",
     "title": "Create an account",
     "content": "On the sign-in page, click New to InverseAudit? Sign up and follow the steps. Confirm your email address with the link we send you before you sign in. If the email doesn’t arrive, click Didn’t get the confirmation email? Resend it. If you were invited by email, sign up with the address the invitation was sent to, so the audits shared with you are linked to your account. ",
     "url": "/account/sign-in-and-profile/#create-an-account",
     
     "relUrl": "/account/sign-in-and-profile/#create-an-account"
-  },"203": {
+  },"204": {
     "doc": "Sign in and your profile",
     "title": "Your profile",
     "content": "Click your name at the top right and choose Profile. You can also click your photo on the Home tab. | Profile - Your full name, credential, title, company name, phone number and photo. Your name and photo appear at the top of the Home tab. The InverseAudit report’s cover prints the building owner’s name, credential and company; when a teammate analyzed the building, it adds their name and credential as Energy analysis. The ASHRAE reports name the analyzer the same way. Untick Email me about new features to stop the product update emails, about one a month; the Unsubscribe link in those emails does the same. Invoices, password resets and the emails about your buildings always come. | Email - Change your email address. | Password - Change your password. | Personal data - Download or delete the personal data in your account. | . To sign out, click your name at the top right and choose Sign out. ",
     "url": "/account/sign-in-and-profile/#your-profile",
     
     "relUrl": "/account/sign-in-and-profile/#your-profile"
-  },"204": {
+  },"205": {
     "doc": "Sign in and your profile",
     "title": "If something goes wrong",
     "content": "I forgot my password On the sign-in page, click Forgot your password? and enter your email. Follow the link in the email to set a new password. I can't see the audits shared with me Sign in with I’m reviewing an audit report, using the email address the audit was shared with. See What clients see. ",
     "url": "/account/sign-in-and-profile/#if-something-goes-wrong",
     
     "relUrl": "/account/sign-in-and-profile/#if-something-goes-wrong"
-  },"205": {
+  },"206": {
     "doc": "Sign in and your profile",
     "title": "Related",
     "content": ". | Contacts and clients - Invite people to InverseAudit | What clients see | Contact support | . ",
     "url": "/account/sign-in-and-profile/#related",
     
     "relUrl": "/account/sign-in-and-profile/#related"
-  },"206": {
+  },"207": {
     "doc": "Subscribe a building",
     "title": "Subscribe a building",
     "content": "A subscription unlocks the energy audit and its reports for one building. For: Subscriber (the building's owner)Where: Home › Building setup › Subscription, then Billing and Plans . ",
     "url": "/account/subscribe/",
     
     "relUrl": "/account/subscribe/"
-  },"207": {
+  },"208": {
     "doc": "Subscribe a building",
     "title": "Steps",
     "content": ". | On Home, click the building’s card to select it, then open the Subscription tab in the Building setup panel. | Click Add to subscription list and confirm. | Open Billing and Plans in the left menu. Your buildings are listed under Buildings ready to subscribe. | Choose a plan. If you have a promo code, enter it under Promo code and click Apply. Then click Subscribe. | Enter your payment details, then click Start Free Trial (Professional plans) or Pay Now (All-In-One Plan). | . To take a building off the list, click Remove from subscription list on its Subscription tab. ",
     "url": "/account/subscribe/#steps",
     
     "relUrl": "/account/subscribe/#steps"
-  },"208": {
+  },"209": {
     "doc": "Subscribe a building",
     "title": "What you’ll see next",
     "content": "Professional plans start with a 3-day free trial. Once the building is subscribed, the Energy Auditing page no longer shows the Not subscribed banner, and you can run the energy audit. ",
     "url": "/account/subscribe/#what-youll-see-next",
     
     "relUrl": "/account/subscribe/#what-youll-see-next"
-  },"209": {
+  },"210": {
     "doc": "Subscribe a building",
     "title": "Invoices",
     "content": "Invoices are on the Invoice tab of Billing and Plans. Select an invoice under Billing history to view it, and click Download PDF to save it. ",
     "url": "/account/subscribe/#invoices",
     
     "relUrl": "/account/subscribe/#invoices"
-  },"210": {
+  },"211": {
     "doc": "Subscribe a building",
     "title": "If something goes wrong",
     "content": "My total is over $2,400 For security, a single payment must be under $2,400. Subscribe some of the buildings first and the rest separately. The Energy Auditing page says \"Not subscribed\" The building has no active subscription, so the energy audit and its reports are limited. Subscribe it with the steps above. ",
     "url": "/account/subscribe/#if-something-goes-wrong",
     
     "relUrl": "/account/subscribe/#if-something-goes-wrong"
-  },"211": {
+  },"212": {
     "doc": "Subscribe a building",
     "title": "Related",
     "content": ". | Cancel a subscription | Sign in and your profile | Account and billing - Compare the plans | . ",
     "url": "/account/subscribe/#related",
     
     "relUrl": "/account/subscribe/#related"
-  },"212": {
+  },"213": {
     "doc": "Systems",
     "title": "Systems",
     "content": "Describe the building’s HVAC and domestic hot water systems, and its schedules for monthly data. For: AnalyzerWhere: Home › Systems card . ",
     "url": "/baseline/systems/",
     
     "relUrl": "/baseline/systems/"
-  },"213": {
+  },"214": {
     "doc": "Systems",
     "title": "Steps",
     "content": ". | On Home, click the building’s Systems card. The window is named Systems, or Systems and schedules for monthly data. | On HVAC and hot water, describe the predominant system under Primary HVAC with Heating and cooling, Air distribution system, Zone terminal type, System configuration, Heating system and Hot water loop. If part of the building has a different system, describe it under Secondary HVAC. Then complete Chilled water plant and Domestic hot water. Options that don’t apply are grayed out automatically. | For monthly data, complete Lighting and HVAC schedules (required); Floors and thermostats is optional. With monthly or hourly data, the Equipment totals tab is optional: enter the building’s total cooling capacity, heating capacity (single-zone systems), supply airflow or boiler capacity only when you have it from nameplates or drawings. The calibration uses an entered total as given and searches the rest. Leave the others on Auto-search. | Click Save changes. | . On a calibrated building, saving a change to the HVAC systems, schedules or equipment totals sends the building back to preparation. It leaves the Benchmarking and Energy Auditing lists until you check inputs and run the calibration again. A change to the domestic hot water system alone updates the model without a new calibration. ",
     "url": "/baseline/systems/#steps",
     
     "relUrl": "/baseline/systems/#steps"
-  },"214": {
+  },"215": {
     "doc": "Systems",
     "title": "The HVAC operating schedule",
     "content": "With monthly data, the calibration uses the schedule as you enter it: monthly bills can’t show what time the building opens. The hours and days set two things: the HVAC’s hours on floors that don’t run 24/7, and when the building is occupied, which shapes the lighting, plug-load and occupancy profiles. | Floors with 24/7 HVAC comes first. When every floor above ground runs 24/7, the rows below it become Occupied from, Occupied until and Occupied days. Enter when people, lights and equipment are in use, for example 5 am to 6 pm. | When only some floors run 24/7, the rows stay HVAC start, HVAC stop and Operating days. They set the HVAC on the other floors, and when the whole building is occupied. | With every floor on 24/7, occupied hours of 22 or more a day show a warning: lights and plug loads would run flat day and night, and the measures for unoccupied hours would save nothing. Most 24/7 buildings still have busy hours. Keep the whole day only if the building is used evenly around the clock. | . ",
     "url": "/baseline/systems/#the-hvac-operating-schedule",
     
     "relUrl": "/baseline/systems/#the-hvac-operating-schedule"
-  },"215": {
+  },"216": {
     "doc": "Systems",
     "title": "What you’ll see next",
     "content": "The Systems card no longer shows Pending. When all four cards are done, check inputs and run the calibration. ",
     "url": "/baseline/systems/#what-youll-see-next",
     
     "relUrl": "/baseline/systems/#what-youll-see-next"
-  },"216": {
+  },"217": {
     "doc": "Systems",
     "title": "Related",
     "content": ". | Supported HVAC systems - Which system types are implemented and tested | Rates - The last data card | . ",
     "url": "/baseline/systems/#related",
     
     "relUrl": "/baseline/systems/#related"
-  },"217": {
+  },"218": {
     "doc": "Start tracking and measure each year",
     "title": "Start tracking and measure each year",
     "content": "Start tracking once the measures are installed, add each year’s bills, see the savings so far, calculate the year, share the results with your client, and end tracking when the measurement period is over. For: AnalyzerTakes: A few minutes per calculationWhere: Analysis › Savings Tracking . On this page . | Start tracking | What the page shows while tracking | Tracking years | Calculate a year | Savings so far | When the bills cost more or less than the model | Share the results | End tracking | If something goes wrong | Related | . ",
     "url": "/tracking/tracking-years/",
     
     "relUrl": "/tracking/tracking-years/"
-  },"218": {
+  },"219": {
     "doc": "Start tracking and measure each year",
     "title": "Start tracking",
     "content": ". | Click Start tracking under The selected measures aren’t installed yet. | Under Measures installed, tick the measures that were installed. If your client marked measures Installed in their plan, those are ticked for you and tagged with what the client said, for example Client: installed Mar 2026. | Under Work completed, enter the month the work was finished. Tracking years start the month after. | Click Start tracking. | . From then on, the building’s calibrated model is kept as it is, calibrated to its current data year. New baseline bills or a recalibration later don’t change the tracking. The monthly estimate and the reminder emails stop. To change the installed measures or the completion month later, click Edit next to Measures installed under How it’s measured. Started by mistake? While no bills are in, click Undo the start at the bottom of the page. The completion month and the installed measures are cleared, any empty tracking year is removed, and the monthly estimates and the reminders start again. ",
     "url": "/tracking/tracking-years/#start-tracking",
     
     "relUrl": "/tracking/tracking-years/#start-tracking"
-  },"219": {
+  },"220": {
     "doc": "Start tracking and measure each year",
     "title": "What the page shows while tracking",
     "content": ". | Tiles - Savings achieved in the last measured year, with its share of the expected savings; Since the retrofit, all measured years together; Energy saved, the electricity and gas saved in the last measured year; and the Audit prediction, the audit’s savings a year with typical weather. Until a year is measured, the first three are empty. | How it’s measured - The method and its four facts: the Baseline model (its data year and fit), the Measures installed and the completion month, the Weather (each year’s actual weather, and the station), and the Costs used to price the savings. See How savings are measured. | Tracking years - One row for each 12-month year, with its bills and results. | A year by month - The year you choose with View: a chart of the baseline and the actual bills each month, with Electricity (kWh) and Natural gas (therms) tabs when the building uses gas, and a table of the year’s totals. | . ",
     "url": "/tracking/tracking-years/#what-the-page-shows-while-tracking",
     
     "relUrl": "/tracking/tracking-years/#what-the-page-shows-while-tracking"
-  },"220": {
+  },"221": {
     "doc": "Start tracking and measure each year",
     "title": "Tracking years",
     "content": "Click + Add a year to add the next 12 months. The first year starts the month after the work was completed, and each year after it a year later. The Bills dialog opens for the new year; see Enter a year’s bills. | Column | What it shows | . | Year | The 12 months, marked Preliminary while only its months so far are measured | . | Bills | How many of the 12 months have their bills | . | Baseline, this year’s weather | What the building would have cost without the measures, in that year’s weather | . | Actual bills | What the bills’ use cost, at the same cost per unit | . | Savings achieved | Baseline minus actual bills | . | Expected savings | Baseline minus the model with the installed measures: what the measures should have saved in that year’s weather | . | Achieved vs expected | Savings achieved as a share of the expected savings | . The Total row adds up the measured years. Preliminary results aren’t included. Each row’s links: . | Add bills or Edit bills - Opens the Bills dialog for the year. | Update so far - Measures the year’s months so far. See Savings so far. | Calculate - Measures the whole year. It shows once all 12 months are in. | View - Shows the year by month below the table. | . A year that isn’t measured yet says why: Needs all 12 months, Ready to calculate, Calculating… or Calculation failed. ",
     "url": "/tracking/tracking-years/#tracking-years",
     
     "relUrl": "/tracking/tracking-years/#tracking-years"
-  },"221": {
+  },"222": {
     "doc": "Start tracking and measure each year",
     "title": "Calculate a year",
     "content": "Once all 12 months have their bills, click Calculate on the year’s row, or Calculate in the Bills dialog. It takes a few minutes. InverseAudit runs the calibrated model with the year’s actual weather, without and with the installed measures, and compares both with the bills. A year can be calculated once the weather for its last bill is final: 10 days after its last bill ends, when the bills have their last days of billing period, or else from the 10th of the month after the year’s last month. Until then, the Bills dialog says from which day. See When a year can be calculated. When the year is measured and it’s shown to your client, InverseAudit offers to email them. See Share the results. ",
     "url": "/tracking/tracking-years/#calculate-a-year",
     
     "relUrl": "/tracking/tracking-years/#calculate-a-year"
-  },"222": {
+  },"223": {
     "doc": "Start tracking and measure each year",
     "title": "Savings so far",
     "content": "You don’t have to wait for the whole year. While a year is open, its months that have bills, one after the other from its first month and with final weather, can be measured already: . | Click Update so far on the year’s row. It shows when a new month is ready and the year can’t be calculated yet. | From the 10th of each month, InverseAudit also updates the months so far by itself. | . The row is marked Preliminary and its figures are in grey italics. View shows the months so far, with Preliminary: 5 of 12 months, for example, and the months without results empty. Savings so far are measured the same way as a full year, month by month, but a part of a year isn’t a year: gas savings come mostly in winter, and electricity savings more in summer. They aren’t scaled up to a year, and they’re left out of the tiles, the total, the PDF and the emails. The year is final once all 12 months are in and calculated. If you change the bills of a month that’s already measured, the preliminary result is cleared until the next update. ",
     "url": "/tracking/tracking-years/#savings-so-far",
     
     "relUrl": "/tracking/tracking-years/#savings-so-far"
-  },"223": {
+  },"224": {
     "doc": "Start tracking and measure each year",
     "title": "When the bills cost more or less than the model",
     "content": "For buildings with monthly bills, the savings are priced at the model’s average cost per unit (see Costs). When a year’s bills average more than 2% more or less per unit than the model, the page says so, for example The 2026 bills cost more per unit than the model assumes, with both costs. Click Rerun the baseline to price the measured years at the bills’ average cost per unit, so the savings are priced at what the building pays. ",
     "url": "/tracking/tracking-years/#when-the-bills-cost-more-or-less-than-the-model",
     
     "relUrl": "/tracking/tracking-years/#when-the-bills-cost-more-or-less-than-the-model"
-  },"224": {
+  },"225": {
     "doc": "Start tracking and measure each year",
     "title": "Share the results",
     "content": ". | Show savings tracking to the client - Tick it at the bottom of the page. Your client then sees this page’s overview, read only, and the measured savings on their own Savings Tracking page. They always see the bills you enter. See What clients see. | Email the client - Emails the last measured year’s savings to your client’s team, pointing them to their Savings Tracking page. It shows once a year is measured, the results are shown to the client, and the client’s company has people. It’s also offered right after a year is calculated. | Measured savings (PDF) - Downloads the measured years, at the top or the bottom of the page. | . ",
     "url": "/tracking/tracking-years/#share-the-results",
     
     "relUrl": "/tracking/tracking-years/#share-the-results"
-  },"225": {
+  },"226": {
     "doc": "Start tracking and measure each year",
     "title": "End tracking",
     "content": "When the measurement period is over, click End tracking at the bottom of the page. The measured years stay as they are, and your client keeps seeing them while they’re shown. No new year or bills can be added, and no estimates or reminders are sent. To continue later, click Resume tracking in the Savings tracking has ended notice. ",
     "url": "/tracking/tracking-years/#end-tracking",
     
     "relUrl": "/tracking/tracking-years/#end-tracking"
-  },"226": {
+  },"227": {
     "doc": "Start tracking and measure each year",
     "title": "If something goes wrong",
     "content": "Calculate doesn't show on the year's row The year needs its bills for all 12 months. Open Add bills: the dialog’s footer says which months are missing, or from which day the year can be calculated. \"Calculation failed\" Click Calculate again. If it fails again, contact support with the building’s name and the year. Start tracking or + Add a year is grayed out The building’s subscription isn’t active. Savings tracking is included while it is. See Subscribe a building. ",
     "url": "/tracking/tracking-years/#if-something-goes-wrong",
     
     "relUrl": "/tracking/tracking-years/#if-something-goes-wrong"
-  },"227": {
+  },"228": {
     "doc": "Start tracking and measure each year",
     "title": "Related",
     "content": ". | Enter a year’s bills - The Bills dialog | How savings are measured - The method in detail | . ",
     "url": "/tracking/tracking-years/#related",
     
     "relUrl": "/tracking/tracking-years/#related"
-  },"228": {
+  },"229": {
     "doc": "What clients see",
     "title": "What clients see",
     "content": "Clients sign in to read the audits shared with them, see the benchmark, plan the measures and follow the savings. For: Clients and the analyzers who share with them . On this page . | What clients see . | Share an audit with a client | For clients: reading a shared audit | Savings tracking . | Before the measures are installed | While the savings are tracked | . | If something goes wrong | Related | . | . ",
     "url": "/share/what-clients-see/",
     
     "relUrl": "/share/what-clients-see/"
-  },"229": {
+  },"230": {
     "doc": "What clients see",
     "title": "Share an audit with a client",
     "content": ". | Add the client’s company on the Clients tab, and add the client as a contact at that company. See Contacts and clients. | Assign the building to that company with Client in the building information. | Invite the contact if they don’t have an account yet. | Post the audit. Only posted audits are visible to clients. | . If you Unpost the audit, clients can no longer see it. ",
     "url": "/share/what-clients-see/#share-an-audit-with-a-client",
     
     "relUrl": "/share/what-clients-see/#share-an-audit-with-a-client"
-  },"230": {
+  },"231": {
     "doc": "What clients see",
     "title": "For clients: reading a shared audit",
     "content": ". | On the InverseAudit sign-in page, choose I’m reviewing an audit report and click Sign in to review. Use the email address your energy consultant has for you. See Sign in. | The Home tab shows a card for each audit: the building, your energy consultant, the potential savings a year, the payback, the ENERGY STAR score now and after the measures (when the audit has one), the measured savings and the date the audit was last posted. Click a building to open its audit. | Use the side menu to move between your pages. Each page has the building at the top; when you have more than one, choose another there. | . | Side menu | What it shows | . | Home | Your audits, as cards | . | Benchmarking | How the building performs: the ENERGY STAR score, the operational and asset scores, and the end uses. It’s read only, and Download PDF saves it. See Understand the benchmark | . | Energy Auditing | The audit report, with the same tabs as your energy consultant’s: Summary, Analysis, Recommendations and Utility analysis | . | Savings Tracking | The potential savings until the measures are installed, then the measured savings and the bills. See Savings tracking | . To ask about the audit, click Ask your energy consultant. To save the report as a PDF, click Download PDF on Energy Auditing and choose Download full report. It is available while the building’s subscription is active. Your plan for the measures. On Energy Auditing, under Recommendations, mark each measure Not decided, Planned or Installed, with the month it was installed if you know it. Your plan is saved as you go. Your energy consultant sees it, gets an email when you mark a measure installed, and starts savings tracking from it. Home and Audits. The Audits tab lists every audit shared with you. Its switch puts an audit on your Home tab or takes it off, as Remove from Home on a card does. It changes only your own Home, not your colleagues’. ",
     "url": "/share/what-clients-see/#for-clients-reading-a-shared-audit",
     
     "relUrl": "/share/what-clients-see/#for-clients-reading-a-shared-audit"
-  },"231": {
+  },"232": {
     "doc": "What clients see",
     "title": "Savings tracking",
     "content": "The Savings Tracking page follows the measures from the audit to the savings they achieve. What it shows depends on where the building is. Before the measures are installed . While the building’s subscription is active, the page shows what the selected measures would save: the potential savings with the last 12 months’ actual weather, a chart of each month’s cost without and with the measures, and the selected measures with Your plan for each. Email me the potential savings sets how often you get the reminder email: Monthly, Quarterly or Off. Until you change it, it follows your energy consultant’s choice (quarterly unless they change it), and it changes only your own email, not your colleagues’. When your energy consultant turns the reminders off for the building, the page says so instead. The email is sent after each month’s estimate, until savings tracking starts, and its unsubscribe link turns it off. While the savings are tracked . Once your energy consultant starts tracking, the page has up to three tabs: . | Overview - When your energy consultant shows it to you: the savings so far, how they’re measured, and each tracking year with its bills and results, read only. A year that’s still open can show Preliminary results for its months so far. See bills opens a year’s bills, and View its measured savings. | Measured savings - Each measured year’s savings, month by month. Download PDF saves them. | Bills - Each year’s bills as your energy consultant entered them: each month’s electricity and natural gas use and cost, how many of the 12 months are in, and the changes noted for the year. It’s read only. If the gas was entered in CCF, as on your bills, it’s shown in CCF, with the therms per CCF used to measure the savings. | . Send your bills to your energy consultant as you usually do, by email for example. They enter them and measure each year once all 12 months are in. When savings tracking has ended, the measured years stay on the page. When the building’s subscription isn’t active, the page says savings tracking isn’t available and who to ask. ",
     "url": "/share/what-clients-see/#savings-tracking",
     
     "relUrl": "/share/what-clients-see/#savings-tracking"
-  },"232": {
+  },"233": {
     "doc": "What clients see",
     "title": "If something goes wrong",
     "content": "The client doesn't see the audit Check that the audit is posted, the building is assigned to the client’s company, and the client is a contact at that company with the email address they sign in with. They need to sign in with I’m reviewing an audit report. The client doesn't see the Overview or Measured savings Tick Show savings tracking to the client at the bottom of your Savings Tracking page. The Bills tab doesn’t need it. See Share the results. Download PDF says the full report isn't available The building’s subscription has ended. Ask the subscriber to renew it. ",
     "url": "/share/what-clients-see/#if-something-goes-wrong",
     
     "relUrl": "/share/what-clients-see/#if-something-goes-wrong"
-  },"233": {
+  },"234": {
     "doc": "What clients see",
     "title": "Related",
     "content": ". | Reports and PDFs - What each report tab contains | Track savings - The analyzer’s side of savings tracking | . ",
     "url": "/share/what-clients-see/#related",
     
     "relUrl": "/share/what-clients-see/#related"
-  },"234": {
+  },"235": {
     "doc": "What InverseAudit does",
     "title": "What InverseAudit does",
     "content": "InverseAudit is an energy auditing platform for commercial buildings. It builds a calibrated energy model of your building from monthly or interval meter data, without the effort that manual modeling and calibration require. ",
     "url": "/start/what-inverseaudit-does/",
     
     "relUrl": "/start/what-inverseaudit-does/"
-  },"235": {
+  },"236": {
     "doc": "What InverseAudit does",
     "title": "The workflow",
     "content": "graph LR A[\"Add a building\"] --&gt; B[\"Enter data\"] B --&gt; C[\"Calibrate\"] C --&gt; D[\"Benchmark\"] D --&gt; E[\"Subscribe\"] E --&gt; F[\"Energy audit\"] F --&gt; G[\"Post the report\"] G --&gt; H[\"Track savings\"] . | Add your building. | Enter its meter data, geometry, systems and rates. | Run the calibration. InverseAudit tunes the model until it matches your meter data. | Review the benchmark results. | Subscribe the building to unlock the energy audit. | In the energy audit, try energy conservation measures and see their savings and payback. | Post the report so your contacts and clients can see it. | Once the measures are installed, track the savings: each year’s bills are compared with the calibrated model run with that year’s weather. | . ",
     "url": "/start/what-inverseaudit-does/#the-workflow",
     
     "relUrl": "/start/what-inverseaudit-does/#the-workflow"
-  },"236": {
+  },"237": {
     "doc": "What InverseAudit does",
     "title": "Why a model should be calibrated",
     "content": "Energy modeling is not always accurate, especially for older existing buildings. A model’s accuracy is limited by the complexity of buildings. It also depends on operational factors such as schedules and occupancy, how systems and equipment are operated, plug loads and weather.1 A model that hasn’t been calibrated with utility data isn’t accurate, so it should be calibrated before energy cost savings are calculated. ",
     "url": "/start/what-inverseaudit-does/#why-a-model-should-be-calibrated",
     
     "relUrl": "/start/what-inverseaudit-does/#why-a-model-should-be-calibrated"
-  },"237": {
+  },"238": {
     "doc": "What InverseAudit does",
     "title": "Why use InverseAudit",
     "content": ". | It creates and calibrates a model based on your utility data and historical weather data. This leads to an accurate and representative model of your building. | Its analysis has the depth of an ASHRAE Level 2 energy audit: savings and costs for each measure, calculated with a calibrated model. | With the ASHRAE Level 1 or Level 2 report and a site visit by a qualified energy auditor, the report can meet ASHRAE Standard 211 for that level. | . InverseAudit can be used for: . | ASHRAE Standard 211 Level 2 energy audits, with a site visit by a qualified energy auditor | Energy audits for building-ordinance requirements (the audit report; filing happens outside InverseAudit) | LEED O+M: Existing Buildings | . ",
     "url": "/start/what-inverseaudit-does/#why-use-inverseaudit",
     
     "relUrl": "/start/what-inverseaudit-does/#why-use-inverseaudit"
-  },"238": {
+  },"239": {
     "doc": "What InverseAudit does",
     "title": "Methodologies and standards",
     "content": "InverseAudit incorporates industry standards such as: . | ASHRAE Standard 90.1 | ASHRAE Standard 211 | IPMVP (International Performance Measurement and Verification Protocol) | . It combines them with its own calibration methods. See How scores are calculated for the models behind the results. To try it, follow the Quick start with the Demo Building. | How Accurate is Energy Modeling in the Market. &#8617; . | . ",
     "url": "/start/what-inverseaudit-does/#methodologies-and-standards",
     
     "relUrl": "/start/what-inverseaudit-does/#methodologies-and-standards"
-  },"239": {
+  },"240": {
     "doc": "What you need",
     "title": "What you need",
     "content": "The information to have ready before you add your first building. ",
     "url": "/start/what-you-need/",
     
     "relUrl": "/start/what-you-need/"
-  },"240": {
+  },"241": {
     "doc": "What you need",
     "title": "General information",
     "content": ". | Occupancy type | Building area (GSF) | Building stories | Building address - Used to find your building’s footprint on the map and to pick the weather data. | Operating hours - Required only for monthly data. For example, Monday through Friday, 8 am to 5 pm, and the number of floors operating 24/7. | Parking area (optional) - Required only for the ENERGY STAR score. | . ",
     "url": "/start/what-you-need/#general-information",
     
     "relUrl": "/start/what-you-need/#general-information"
-  },"241": {
+  },"242": {
     "doc": "What you need",
     "title": "Meter data",
     "content": ". | Monthly data - 12 months of utility bills. | Interval data - 12 months (13 recommended) of 15-, 30- or 60-minute meter data, usually from a smart meter or a BEMS (Building Energy Management System). Interval data gives a more accurate model. | . See Supported data formats. ",
     "url": "/start/what-you-need/#meter-data",
     
     "relUrl": "/start/what-you-need/#meter-data"
-  },"242": {
+  },"243": {
     "doc": "What you need",
     "title": "Systems",
     "content": ". | Only high-level information about the HVAC and domestic hot water systems is required. For example, a rooftop unit with electric heat. | For monthly data, the building’s lighting and HVAC schedules are also required. | . ",
     "url": "/start/what-you-need/#systems",
     
     "relUrl": "/start/what-you-need/#systems"
-  },"243": {
+  },"244": {
     "doc": "What you need",
     "title": "Good to have",
     "content": ". | Your utility rates. Without them you can use an average rate, but demand cost savings and utility incentives aren’t calculated. | . No as-built architectural or mechanical drawings are required. ",
     "url": "/start/what-you-need/#good-to-have",
     
     "relUrl": "/start/what-you-need/#good-to-have"
-  },"244": {
+  },"245": {
     "doc": "What you need",
     "title": "Related",
     "content": ". | Quick start with the Demo Building - Try the whole workflow first | Add a building - Start with your own building | . ",
     "url": "/start/what-you-need/#related",
     
     "relUrl": "/start/what-you-need/#related"
-  },"245": {
+  },"246": {
     "doc": "What's new",
     "title": "What’s new",
     "content": "Recent changes to InverseAudit. ",
     "url": "/reference/whats-new/#whats-new",
     
     "relUrl": "/reference/whats-new/#whats-new"
-  },"246": {
+  },"247": {
     "doc": "What's new",
     "title": "December 2026",
-    "content": ". | Measure descriptions in every report. After the measure summary, each measure’s existing condition, recommendation and implementation are laid out under its name from the summary, in the summary’s order, low-cost and no-cost measures first, with its energy cost savings, net cost, payback and life. The ASHRAE Level 1 report now has them too. See Reports. | ENERGY STAR score from the utility data. The ENERGY STAR score and site EUI are now from the building’s year of utility data, as Portfolio Manager scores a building, instead of the calibrated model with typical weather. A fuel without bills takes the calibrated model’s use. The score after the retrofit is the same year less the measures’ modeled savings. A line under the score says what it’s from and gives the calibrated model’s own score. The score is recalculated when you next open Benchmarking or Energy Auditing; a posted audit keeps the score it was posted with until you unpost it. See ENERGY STAR score. | Electricity end uses in the ASHRAE reports. The ASHRAE reports now chart the baseline’s electricity by end use, in kWh, as well as all fuels together. At Level 1 it’s beside the all-fuels chart; at Level 2 it opens the End-use breakdown’s page. An all-electric building gets only the one chart, which is already its electricity. The reports’ end-use charts and tables use the model’s end-use names, as the rest of InverseAudit does, such as Ventilation, Pumps and Plug Load. See The ASHRAE Level 1 and Level 2 reports. | Acronyms and definitions in the reports. The report’s Acronyms and definitions section is now two tables, with the terms in bold and in alphabetical order. Each report lists only the acronyms it uses, now including units such as MMBtu, kWh and kW and system terms such as VAV and SHGC. The definitions add calibrated model, simple payback, weather-normalized, R-value and U-value, and ROI as each report gives it: a band from the payback at Level 1, the savings ÷ the net cost elsewhere. | The site visitor and the analyst. The ASHRAE report’s Site visit tab asks Who was on site and whether the qualified energy auditor was among them; Standard 211 needs the auditor on site, so No keeps the report a draft. When someone other than the auditor analyzed the building, the covers name them under Prepared by as Energy analysis, with their credential, and the ASHRAE report’s contacts list them. See Who visits and who analyzes. | . ",
+    "content": ". | Solar panels with monthly bills. The Electricity (monthly data) tab has the Solar array capacity box too. With a capacity, the calibration puts the array in the model, sized at the capacity less PVWatts’ default 14% losses, so net bills are no longer taken as all the building used. Recalibrate to use this. See Solar panels. | Measure descriptions in every report. After the measure summary, each measure’s existing condition, recommendation and implementation are laid out under its name from the summary, in the summary’s order, low-cost and no-cost measures first, with its energy cost savings, net cost, payback and life. The ASHRAE Level 1 report now has them too. See Reports. | ENERGY STAR score from the utility data. The ENERGY STAR score and site EUI are now from the building’s year of utility data, as Portfolio Manager scores a building, instead of the calibrated model with typical weather. A fuel without bills takes the calibrated model’s use. The score after the retrofit is the same year less the measures’ modeled savings. A line under the score says what it’s from and gives the calibrated model’s own score. The score is recalculated when you next open Benchmarking or Energy Auditing; a posted audit keeps the score it was posted with until you unpost it. See ENERGY STAR score. | Electricity end uses in the ASHRAE reports. The ASHRAE reports now chart the baseline’s electricity by end use, in kWh, as well as all fuels together. At Level 1 it’s beside the all-fuels chart; at Level 2 it opens the End-use breakdown’s page. An all-electric building gets only the one chart, which is already its electricity. The reports’ end-use charts and tables use the model’s end-use names, as the rest of InverseAudit does, such as Ventilation, Pumps and Plug Load. See The ASHRAE Level 1 and Level 2 reports. | Acronyms and definitions in the reports. The report’s Acronyms and definitions section is now two tables, with the terms in bold and in alphabetical order. Each report lists only the acronyms it uses, now including units such as MMBtu, kWh and kW and system terms such as VAV and SHGC. The definitions add calibrated model, simple payback, weather-normalized, R-value and U-value, and ROI as each report gives it: a band from the payback at Level 1, the savings ÷ the net cost elsewhere. | The site visitor and the analyst. The ASHRAE report’s Site visit tab asks Who was on site and whether the qualified energy auditor was among them; Standard 211 needs the auditor on site, so No keeps the report a draft. When someone other than the auditor analyzed the building, the covers name them under Prepared by as Energy analysis, with their credential, and the ASHRAE report’s contacts list them. See Who visits and who analyzes. | . ",
     "url": "/reference/whats-new/#december-2026",
     
     "relUrl": "/reference/whats-new/#december-2026"
-  },"247": {
+  },"248": {
     "doc": "What's new",
     "title": "November 2026",
     "content": ". | The building’s UBID. The building information’s Reporting ID is now UBID. It holds the building’s Unique Building ID, DOE’s identifier, calculated from its footprint and updated when the footprint changes, unless you’ve entered another UBID there. The BuildingSync export carries it, and Audit Template shows it as the building’s Unique Building ID. See Change the building information. | Export to BuildingSync. On Energy Auditing, Download PDF › BuildingSync XML saves the audit as a BuildingSync file, for DOE’s Audit Template and other programs that take BuildingSync. Name the Audit Template report the audit is filed under, and the file imports there with the contacts, the envelope and systems, the meter data month by month, the end uses, the benchmark and each measure. See Export to BuildingSync. | Measure savings against today’s model. Each Update also runs the building’s model with no measures, and each measure’s savings are measured against it, so a measure that changes nothing saves nothing. When that run differs from the calibrated model by more than 1%, the page says so: run the calibration again. See If something goes wrong. | Occupied hours for 24/7 buildings. With monthly bills and every floor on 24/7 HVAC, the Systems dialog asks Occupied from, Occupied until and Occupied days: when people, lights and equipment are in use. Occupied hours of 22 or more a day show a warning. See The HVAC operating schedule. | The actual year’s sun. The calibration and savings tracking calculate each hour’s solar radiation from the meter year’s cloud cover, temperatures, humidity and wind, instead of taking the typical year’s, so heating and cooling follow a cloudier or sunnier year than usual. Recalibrate to use this. See Check inputs and run calibration. | Benchmarking in the audit report. The InverseAudit report has a Benchmarking section after the Executive summary, with the Benchmarking page’s scores, end uses and analyses. Download PDF on Energy Auditing also has it on its own. The ASHRAE reports don’t include it. See Download a PDF. | Reminder email to the client’s team. Before tracking starts, the Savings Tracking page sets how often the client’s team gets the savings reminder: Quarterly, Monthly or Off, which stops them all. A person who chose their own on their page keeps it. The building’s owner no longer gets a reminder: the same estimate is on the Savings Tracking page. See Reminder emails. | More room for the report. On Energy Auditing, › in the Measures panel’s title bar narrows the panel to a strip of its buttons, so the report gets the width; ‹ opens it again. The Site visit tab narrows it by itself. See Measures panel. | Provided in Items to verify. The ASHRAE report’s Items to verify has a Provided column instead of Entered, for what the owner or operator gave you (drawings, BAS printouts, interviews), and you can type in it. With monthly bills it starts from the Systems dialog. With interval data the operating hours and setpoints start empty, since the calibration finds them from the data; the report no longer prints the starting values as entered. See The site visit questions. | Lighting and plug load control on weekends. The occupied and unoccupied reductions now follow Days of Operation: Saturday and Sunday are occupied during the HVAC hours only when the building operates then, and Friday keeps its occupied hours until HVAC shutdown. Before, a Monday–Friday building got the occupied reduction on weekend days, so the savings of these two measures change the next time you calculate. The profiles in the Measures panel show the same hours, and on 24/7 floors the plug load profile now shows the occupied reduction too. See Space Use. | General HVAC questions at Level 1. The ASHRAE report’s Site visit tab asks for the main HVAC system and its heating source at both levels, checked against the model, and at Level 1 for the controls and any HVAC observations. The Facility description has an HVAC table after Space functions. The outside air dampers question is Level 2 only. See Checks against the site visit and the bills. | Calibration progress. The Progress tab in the Building setup panel shows the calibration’s search as it runs: each simulation’s fit score, the best so far with its CV(RMSE) and NMBE against the Guideline 14 limits, and about how long is left. Every calibration length now ends by refining the best match. See What you’ll see next. | Equipment totals with hourly data. The Systems dialog’s Equipment totals tab is there for hourly meter data too, for the totals you have from nameplates or drawings. See Systems. | Furnace Heating in percent. In the Measures panel, the furnace efficiency is a percentage, for example 82, up to 95. See Air-side. | Monthly bills and daylight saving. With monthly bills, the model keeps its schedules on the same hours all year, without daylight saving. Recalibrate to use this. See Times and daylight saving. | Savings tracking. After the audit is posted, the Savings Tracking page shows what the selected measures would save with the last 12 months’ actual weather, updated each month, and reminder emails go to the building owner and the client’s team. Once the measures are installed, start tracking and enter each year’s bills: each year is measured against the calibrated model run with that year’s actual weather (IPMVP Option D). See Track savings. | The Bills dialog has each bill’s Last day of billing period, so the model runs over the bills’ own periods, takes gas in CCF with the bill’s therms per CCF, accepts numbers only, and says why Calculate isn’t available yet. Fill from the bills reads the bill files with AI and puts each bill in the month its period ends. See Enter a year’s bills. | Savings so far. An open tracking year’s months with bills can be measured before the year is complete, as a preliminary result, with Update so far or by themselves each month. See Savings so far. | Weather from the 10th. A month’s actual weather is used from the 10th of the next month, when its data is final: for the monthly estimate, Update now, the savings so far and calculating a year. See The weather. | For clients, a side menu with Home, Benchmarking (read only, with Download PDF), Energy Auditing and Savings Tracking, where they see the potential savings, the measured savings and the bills you enter, read only, and choose how often they get the reminder email. See What clients see. | Sign in asks “How do you use InverseAudit?” with a card for each role, and the sign-in form shows the choice, with a switch to change it. Google sign-in keeps the choice too. See Sign in and your profile. | Scores after the retrofit count only their own kind of measure: the asset score the envelope and equipment measures, the operational score the Operations measures. How scores are calculated now explains the three models, what each one changes, the formula with an example, and the scores by end use. | ASHRAE report checks. Three site visit questions (outside air dampers when unoccupied, the water heater, and at Level 2 the economizer), Differs notes where the model disagrees with the site visit or is below the federal minimum efficiency, the rates against the bills, the causes when gas is above the model, a humidity caution for high setbacks in humid climates, and report checks in the page header. See Checks against the site visit and the bills. | When a utility isn’t calibrated, the ASHRAE reports say so, for the owner to check, with the bills against the model and the possible causes. Confirmed items under Items to verify print as Modeled, verified. See When a utility isn’t calibrated. | Archive a building you no longer need in your lists, and bring it back with View archived. See Archive a building. | Calibration also tries the supply fan’s speed control for single-zone systems, and the economizer’s high limit from 60 °F to 75 °F. See Check inputs and run calibration. | ASHRAE Level 2 report. On Energy Auditing, choose Report: ASHRAE Level 2 to add the pages ASHRAE Standard 211 asks for a Level 2 audit, including a compliance form, the facility and its systems, an equipment inventory, calibration results and more about each measure. A qualified energy auditor completes them in the new Site visit tab, and the report stays a draft until they’re done. Report: ASHRAE Level 1 gives the Level 1 report, with only the entries Level 1 asks for. See The ASHRAE Level 1 and Level 2 reports. | One table for each set of figures. The Level 2 report no longer repeats the same figures in two tables: the Analysis section opens with the end uses of every fuel and the End-use breakdown (now with each end use’s peak kW), the cost table gives the material, labor and markup, the savings by measure leave the totals to the QA/QC check, and the Utility analysis is the historical energy use, with the EUI and costs by year only for buildings with several years. See What the report adds. | Each level’s own measure summary. The Level 2 report no longer has Level 1’s measure summary with Low, Medium and High bands: it has the standard’s Level 2 form with each measure’s figures, at the top of Recommendations, and each measure’s comfort and other non-energy impacts are next to its O&amp;M impact. See Measure text and priorities. | One measure table in every report PDF. The InverseAudit report’s Recommendations open with the same measure table as the Level 2 report, with each measure’s description, life, ROI and payback, low-cost and capital measures listed apart, and all measures together. The report PDFs no longer print the SIR; the Recommendations tab still shows it. See Reports and PDFs. | A shorter Level 1 report. The ASHRAE Level 1 report’s Analysis is the baseline’s energy use by end use, and its Recommendations are the measure summary, without InverseAudit’s measure-by-measure results, which are Level 2’s. See What Level 1 leaves out. | Bill costs in the ASHRAE reports. On the Historical energy use page, a bill without its cost on the meter data gets an estimate at the average rate (the year’s cost ÷ use at the building’s rates), in grey, instead of a blank and a $0 total. The interval data’s estimate and the Annual summary use the same rate. See What the report adds. | Standard 211 or not. When no program asks for ASHRAE Standard 211, untick This project must meet ASHRAE Standard 211 on the ASHRAE report’s Site visit tab (Compliance page). Every entry becomes optional, the report is never a draft, and it keeps its pages without naming the standard, claiming compliance or printing the compliance form. See If the project doesn’t need to meet Standard 211. | Report PDFs have one layout: every section’s tables have names on the left and numbers on the right, and the ASHRAE reports’ charts match the rest of the report. Natural gas is orange in every chart, the charts sit centred under their titles, and headings are in sentence case. The cover has no page header or footer, and its statement and signatures sit at the foot of the page. Each file’s name starts with the report type, such as ASHRAE Level 2. For the InverseAudit report, Download PDF also has Appendix B: Carbon impact of measures. See Reports and PDFs. | Report fixes. Charts in the report PDFs are always printed in full; on a busy server some used to print half-drawn or blank. Appendix A gives the building’s type, the energy data it covers and the calibration’s results, instead of fixed text. An ASHRAE report’s cover isn’t certified while the report is a draft. Report text written from older results, for example before new utility rates, is flagged on the Energy Audit page and when you post. See Calculate, update and post. | Benchmarking PDF. Download PDF on the Benchmarking page prints the Scores and End uses tabs with every table, chart and analysis. See Understand the benchmark. | The end-use score tables have a score shading key, on the page and in the PDF, and each fuel keeps its own color in the share of energy cost (electricity blue, natural gas orange). See Scenarios and the energy use gap. | The Typical Operation Scenario uses the schedules of the ASHRAE Standard 90.1-2007 User’s Manual for the building type, from the next calibration. See How scores are calculated. | When Benchmarking or Energy Auditing has no building to show, it says why (no building yet, none calibrated, or none pinned) and links to the next step on Home. | Rates from your bills. The AI bill import reads each bill’s total cost, and each rate becomes the bills’ average cost per unit. Check Inputs warns when a rate you entered is more than 25% off the bills. See Rates. | Natural gas. The calibration fits the year’s total gas use, so a month the utility skipped and billed with the next one does no harm: enter 0 for it. If your bills are actual meter readings, tick Bills are actual meter readings to compare each month instead. See Meter data. | Calibration. Hourly calibrations are scored on bias (NMBE) as well as CV(RMSE), as monthly ones are, and gas and fuel bills weigh at most 25% of the score. The search starts from the schedules and setpoints you entered. See Check inputs and run calibration. | Weather. The calibration uses the meter year’s measured cloud cover and station pressure along with temperatures, and typical-year runs use TMYx 2011-2025 weather from the nearest station (CWEC in Canada). Baselines that already have a TMY3 typical year keep it. | Time. Meter data, weather and charts are in the building’s local standard time. Interval files recorded in clock time (with daylight saving) are converted automatically, and the model applies daylight saving to its schedules. Recalibrate hourly baselines to use this. See Supported data formats. | Green Button import reads the file’s units correctly (a 15-minute Wh file used to come in far too large), subtracts solar export from delivered energy, and uses electricity readings only. | Fuel oil bills are counted in gallons, purchased steam bills now count in the calibration, and chilled water and steam meter data are used in hourly calibrations whenever they’re uploaded. | A billing year that starts on February 29 now covers the full year. | . ",
     "url": "/reference/whats-new/#november-2026",
     
     "relUrl": "/reference/whats-new/#november-2026"
-  },"248": {
+  },"249": {
     "doc": "What's new",
     "title": "October 2026",
     "content": ". | Benchmarking has two tabs, Scores and End uses, under one bar with the building and Run AI analysis, and each text says whether it is an AI analysis or the Standard text. See Understand the benchmark. | On Energy Auditing, the ECM Explorer is now the Measures panel, with one key for the colored dots, and the PDFs are under Download PDF at the top. See Run an energy audit and Reports and PDFs. | Tables have one Export menu (Copy, Print, Excel, PDF); Portfolio also has Columns. | Each person at a client company has their own Home tab. See What clients see. | End-Use Benchmarking now opens with the site EUI of the three compared scenarios and a new Energy Use Gap tab. See Scenarios and the energy use gap. | The Benchmark page shows the model fit as bars, with CV(RMSE) and NMBE against the ASHRAE Guideline 14 limits. See Read the calibration results. | The ENERGY STAR score uses the modeled floor area and is recalculated automatically when the model changes. See Scores. | Choose a calibration length: Quick, Standard or Thorough. See Check inputs and run calibration. | New accounts include a calibrated Demo Building to try the whole workflow. See Quick start with the Demo Building. | The Recommendations table shows the correct fuel oil, chilled water and steam savings for each measure. | Saving meter data without changes no longer sends a calibrated baseline back to preparation. | . ",
     "url": "/reference/whats-new/#october-2026",
     
     "relUrl": "/reference/whats-new/#october-2026"
-  },"249": {
+  },"250": {
     "doc": "What's new",
     "title": "Recently added",
     "content": ". | AI utility bill import fills in meter data from your bills and interval data files. See Meter data. | AI insights explain the benchmark results, and AI-suggested ECMs rate the measures. See AI insights and the Measures panel. | AI Analyze rewrites the audit report’s text. See Calculate, update and post. | The ECM Explorer has an Electrification tab for replacing fossil-fuel heating. See ECM parameters. | . ",
     "url": "/reference/whats-new/#recently-added",
     
     "relUrl": "/reference/whats-new/#recently-added"
-  },"250": {
+  },"251": {
     "doc": "What's new",
     "title": "January 2024",
     "content": ". | Monthly meter data is supported. | . ",
     "url": "/reference/whats-new/#january-2024",
     
     "relUrl": "/reference/whats-new/#january-2024"
-  },"251": {
+  },"252": {
     "doc": "What's new",
     "title": "What's new",
     "content": " ",
